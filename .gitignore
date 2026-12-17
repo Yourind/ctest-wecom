@@ -1,0 +1,10 @@
+node_modules/
+cookie.txt
+wecom-webhook.txt
+config.json
+state.json
+*.log
+.browser-profile/
+.playwright-profile/
+playwright-report/
+test-results/

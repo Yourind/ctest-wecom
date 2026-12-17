@@ -1,0 +1,19 @@
+{
+  "taskId": "6ad1f5a1803bb82c6dcba566",
+  "taskName": "鲸眼4.7",
+  "baseUrl": "https://devops.cwoa.net",
+  "projectId": "aiops",
+  "tenantId": "Canway",
+  "cookieFile": "cookie.txt",
+  "webhookFile": "wecom-webhook.txt",
+  "stateFile": "state.json",
+  "logFile": "ctest-wecom.log",
+  "onlyOnChange": false,
+  "browser": {
+    "channel": "msedge",
+    "profileDirectory": "%LOCALAPPDATA%\\ctest-wecom\\browser-profile",
+    "headless": true,
+    "timeoutSeconds": 60,
+    "loginTimeoutSeconds": 600
+  }
+}
